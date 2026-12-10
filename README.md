@@ -1,4 +1,4 @@
-# Syntax
+# vimwok-syntax
 
 Tree-sitter highlighting with explicit parser installation.
 
@@ -6,7 +6,7 @@ Tree-sitter highlighting with explicit parser installation.
 require("nvim_syntax").setup()
 ```
 
-Requires nvim-editor-core and the nvim-treesitter provider compatible with your Neovim version. Parser installation is available through `:ParsersInstall`.
+Requires vimwok-editor-core and the nvim-treesitter provider compatible with your Neovim version. Parser installation is available through `:ParsersInstall`.
 
 <!-- package-keys -->
 ## Developer profile shortcuts
